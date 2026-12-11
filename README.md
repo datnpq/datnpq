@@ -1,8 +1,13 @@
 ## Hi, I'm Dat 👋
 
-**Sales guy turned builder, in Ho Chi Minh City, Vietnam.** Nine years of finding customers and reading the numbers. Now I write the software myself.
+**Tech-trained, sales-made, product-minded.** I studied technology, spent my early career selling it (Lalamove, UrBox), co-founded two startups, then moved into product.
 
-By day I'm Founder & CEO of [REALITECH](https://realitech.dev), a software company in Ho Chi Minh City that builds [RealiStudio](https://realitech.dev), a no-code WebAR and XR builder: add 3D, video and hotspots, share one link, no app to install.
+Today I'm Founder & CEO of [REALITECH](https://realitech.dev), a software company in Ho Chi Minh City that builds [RealiStudio](https://realitech.dev), a no-code WebAR and XR builder: add 3D, video and hotspots, share one link, no app to install.
+
+**What I focus on now:**
+- **Applied AI for businesses**: AI agents, LLM workflows and 3D generation that remove real manual work
+- **Technology for education**: tools that let teachers use AR, 3D and AI in class without a developer
+
 On the side I'm shipping **12 products in 12 months**, in public.
 
 [X @datnpq](https://x.com/datnpq) · [LinkedIn](https://www.linkedin.com/in/datnpq) · [Blog (Vietnamese)](https://datmonde.com)
@@ -43,7 +48,7 @@ Tools I made for my own work, then open-sourced.
 | 2017–2019 | **Lalamove Vietnam**, on the first business development team. Best Sales HCMC in July 2018. Plugged the delivery API into merchants' order flows; B2B went from 23% to 50% of HCMC revenue. | — |
 | 2019–2021 | **First startups.** Co-founded Beaudy.vn, a beauty booking marketplace, and a small software studio. | — |
 | 2021–2024 | **Bootstrapped a jewelry brand.** Shot the photos, ran the ads, read the P&L every month. 2023: 1.44B VND from 3,040 orders, on 72% less Meta ad spend than 2022. | 2022: [checkthanso](https://github.com/datnpq/checkthanso), [checkmenhkhuyet](https://github.com/datnpq/checkmenhkhuyet), my first web tools · 2023: [patronus-loyalty](https://github.com/datnpq/patronus-loyalty) |
-| 2024–2025 | **Learning by building**, then starting **Realitech** (incorporated July 2025). Pitched "Why XR Adoption Struggles" at Next Wave of Startups 2025. | [apple-clone-website](https://github.com/datnpq/apple-clone-website), [flappy-bird](https://github.com/datnpq/flappy-bird), [datasciencecoursera](https://github.com/datnpq/datasciencecoursera) |
-| 2026 | **Shipping my own products**, in public. The astrology tools from 2022 grew into Vân Quẻ. | [tuvikit](https://github.com/datnpq/tuvikit), [matrix-destiny](https://github.com/datnpq/matrix-destiny), and everything above |
+| 2024–2025 | **Back to studying tech** (B.Sc. IT, plus pedagogy and university-lecturer certifications at HCMUE), learning by building, then starting **REALITECH** (incorporated July 2025). Pitched "Why XR Adoption Struggles" at Next Wave of Startups 2025. | [apple-clone-website](https://github.com/datnpq/apple-clone-website), [flappy-bird](https://github.com/datnpq/flappy-bird), [datasciencecoursera](https://github.com/datnpq/datasciencecoursera) |
+| 2026 | **Applied AI and education.** Shipping my own products in public, with a focus on AI for businesses and technology for teachers. The astrology tools from 2022 grew into Vân Quẻ. | [tuvikit](https://github.com/datnpq/tuvikit), [matrix-destiny](https://github.com/datnpq/matrix-destiny), and everything above |
 
 The long version, in Vietnamese: [datmonde.com](https://datmonde.com/hanh-trinh).
