@@ -2,10 +2,12 @@
 
 **Sales guy turned builder, in Ho Chi Minh City, Vietnam.** Nine years of finding customers and reading the numbers. Now I write the software myself.
 
-By day I run [Realitech](https://realitech.dev), a no-code WebAR platform: scan → create → publish.
+By day I'm Founder & CEO of [REALITECH](https://realitech.dev), a software company in Ho Chi Minh City that builds [RealiStudio](https://realitech.dev), a no-code WebAR and XR builder: add 3D, video and hotspots, share one link, no app to install.
 On the side I'm shipping **12 products in 12 months**, in public.
 
 [X @datnpq](https://x.com/datnpq) · [LinkedIn](https://www.linkedin.com/in/datnpq) · [Blog (Vietnamese)](https://datmonde.com)
+
+**Where my code lives:** this account is personal (tools, experiments, my story) · company work is at [@realitechteam](https://github.com/realitechteam) · side projects are at [@phoenixvn](https://github.com/phoenixvn)
 
 ---
 
@@ -31,8 +33,8 @@ Tools I made for my own work, then open-sourced.
 | [llm-gateway-hub](https://github.com/datnpq/llm-gateway-hub) | One OpenAI-compatible endpoint in front of Bedrock, Vertex AI, Azure OpenAI and watsonx, with fallback and usage tracking | Self-host |
 | [file-organizer-skill](https://github.com/datnpq/file-organizer-skill) | An agent skill that tidies Downloads and Desktop, and counts files before and after so nothing goes missing | Agent skill |
 | [WikiGlobe](https://github.com/datnpq/wikiglobe) | Wikipedia on a 3D globe: ~1.5M geotagged articles, a history timeline, and a WebXR mode for Quest 3 | [Open](https://datnpq.github.io/wikiglobe/) |
-| [Vân Quẻ](https://github.com/datnpq/vanque-browser) | An offline desktop browser for Eastern astrology (Tử Vi, I Ching, lunar calendar) | [Download](https://vanque.pages.dev) |
-| [shiba-uptime](https://github.com/datnpq/shiba-uptime) | An outside-in uptime probe that alerts on Telegram, plus why it lives in its own public repo | GitHub Actions |
+| [Vân Quẻ](https://github.com/phoenixvn/vanque-browser) | An offline desktop browser for Eastern astrology (Tử Vi, I Ching, lunar calendar) | [Download](https://vanque.pages.dev) |
+| [shiba-uptime](https://github.com/phoenixvn/shiba-uptime) | An outside-in uptime probe that alerts on Telegram, plus why it lives in its own public repo | GitHub Actions |
 
 ### How I got here
 
